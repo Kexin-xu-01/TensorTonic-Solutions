@@ -8,13 +8,13 @@ def precision_recall_at_k(recommended: list, relevant: list, k: int) -> list[flo
 
     print(top_k)
 
-    topk_in_relevant = 0 
-    for i in top_k:
-        if i in relevant:
-            topk_in_relevant += 1 
-        
-    precision = topk_in_relevant / k 
+    # topk_in_relevant = 0 
+    # for i in top_k:
+    #     if i in relevant:
+    #         topk_in_relevant += 1 
 
+    topk_in_relevant = sum(n in relevant for n in top_k)
+    precision = topk_in_relevant / k 
     print(precision)
 
     recall = topk_in_relevant / len(relevant)
