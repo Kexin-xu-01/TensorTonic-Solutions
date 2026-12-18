@@ -16,8 +16,6 @@ def entropy_node(y: list[int]) -> float:
 
     # return -1 * entropy
 
-    print(np.unique(y, return_counts = True))
-
     classes, num_each_class = np.unique(y, return_counts = True)
     frac_each_class = num_each_class / len(y)
 
