@@ -32,13 +32,8 @@ def pca_projection(X: list, k: int) -> list:
     eigenvalues = calculate_eigenvalues(covariance) # d 
 
     eigenvalues, eigenvectors = np.linalg.eig(covariance)
-    print(eigenvalues)
-    print(eigenvectors)
 
-    print(eigenvectors[np.argsort(-eigenvalues)])
-    top_k_eigenvectors = eigenvectors[:, np.argsort(-eigenvalues)][:, 0:k]
-    print('top_k_eigenvectors shape', top_k_eigenvectors.shape) # d x k 
-    print(top_k_eigenvectors)
+    top_k_eigenvectors = eigenvectors[:, np.argsort(-eigenvalues)][:, 0:k]  # d x k 
 
     print(X_c) # n x d
 
