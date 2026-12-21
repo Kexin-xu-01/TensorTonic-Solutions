@@ -11,15 +11,6 @@ def covariance_matrix(X: list) -> np.ndarray:
     N = len(X)
     covariance = X_c.T @ X_c / (N-1)
     return covariance, X_c
-
-def calculate_eigenvalues(matrix: list) -> np.ndarray:
-    """
-    Returns a sorted NumPy array of real eigenvalues.
-    """
-
-    eigenvalues = np.linalg.eigvals(matrix)
-
-    return np.sort(eigenvalues)
     
 def pca_projection(X: list, k: int) -> list:
     """
@@ -28,8 +19,6 @@ def pca_projection(X: list, k: int) -> list:
     # Write code here
     # X: n x d
     covariance, X_c = covariance_matrix(X) # d x d
-
-    eigenvalues = calculate_eigenvalues(covariance) # d 
 
     eigenvalues, eigenvectors = np.linalg.eig(covariance)
 
