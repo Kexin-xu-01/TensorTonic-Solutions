@@ -7,7 +7,6 @@ def zscore_standardize(X: list, axis: int = 0, eps: float = 1e-12) -> np.ndarray
     # Write code here
     mean = np.mean(X, axis = axis)
     std = np.std(X, axis = axis, ddof = 0)
-    #std = np.asarray([0 if s <= eps else s for s in std])
 
     if axis == 0: 
         z = (X - mean) / (std)
