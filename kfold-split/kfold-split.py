@@ -8,12 +8,10 @@ def kfold_split(N: int, k: int, shuffle: bool = True, seed: int = 0) -> list:
     # Write code here
     output = []
     sample = list(range(N))
-    print(sample)
 
-    if shuffle == True:
+    if shuffle:
         rng = np.random.default_rng(seed)
         rng.shuffle(sample)
-        print(sample)
 
     group_num = math.floor(N/k)
 
