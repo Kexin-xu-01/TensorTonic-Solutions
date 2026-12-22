@@ -18,8 +18,6 @@ def batch_generator(X: list, y: list, batch_size: int, seed: int = 42, drop_last
     for i in range(0, len(X), batch_size):
         output_X.append(np.array(X[i:i+batch_size]))
         output_y.append(np.array(y[i: i+batch_size]))
-        
-    #print(output_X)
     
     if drop_last == True:
         if len(output_X[-1]) < batch_size:
@@ -27,8 +25,6 @@ def batch_generator(X: list, y: list, batch_size: int, seed: int = 42, drop_last
             output_X.pop(-1)
             output_y.pop(-1)
 
-                
-    print(output_X)
     batch = []
     for x, y in zip(output_X, output_y):
         yield (x, y)
