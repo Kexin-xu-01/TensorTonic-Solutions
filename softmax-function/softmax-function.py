@@ -12,13 +12,11 @@ def softmax(x: list) -> np.ndarray:
         x = np.expand_dims(x, axis = 0)
     m = np.max(x, axis = 1)
     m = np.expand_dims(m, axis = 1)
-    print(m)
     
     exp = np.exp(np.subtract(x, m))
-    print(exp)
 
     exp_sum = np.sum(exp,axis = 1)
-    print(exp_sum)
+
     exp_sum = np.expand_dims(exp_sum, axis = 1)
     output = exp/exp_sum
 
