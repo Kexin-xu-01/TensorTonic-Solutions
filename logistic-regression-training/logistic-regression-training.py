@@ -10,39 +10,34 @@ def train_logistic_regression(X: np.ndarray, y: np.ndarray, lr: float = 0.1, ste
     """
     Returns the trained weights and bias as (w, b).
     """
-    w = np.zeros((X.shape[1]))
+    # Write code here
+    D = X.shape[1]
+    # X: n, d
+
+    w = np.zeros([D, ]) # w: d 
     b = 0
 
-    for step in range(steps):
+    for i in range(steps):
 
-        y_pred = _sigmoid(X @ w + b)
+        p = _sigmoid(X @ w + b) # n, d * d, => p: n 
+        print("p", p )
 
-        eps = 1e-8
-        safe_y_pred = np.clip(y_pred, eps, 1-eps)
+        L = -np.mean( y * np.log(p) + (1-y) * np.log(1-p))
+        print("loss", L )
 
-        loss = -np.average(y * np.log(safe_y_pred) + (1-y) * np.log(1 - safe_y_pred))
+        grad_w = np.divide(X.T @ (p - y), len(y))  #  (d,n) * n, 
+        print("grad_w", grad_w)
+
+        grad_b = np.mean(p - y) # scalar
+        print("grad_b", grad_b)
+
+        w -= lr * grad_w
+        b -= lr * grad_b
+
+
+    return w,b
+
+
     
-        grad_w = X.T @ (y_pred - y) / len(y)
-        grad_b = np.mean(y_pred - y)
-        w = w - lr * grad_w
-        b = b - lr * grad_b
 
-        if step % 20 == 0:
-            print(f"step {step}, loss {loss: .4f}")
-    return (w, b)
-
-# test
-X = np.array([
-    [0],
-    [1],
-    [2],
-    [3],
-    [4],
-    [5]
-])
-
-y = np.array([0, 0, 0, 1, 1, 1])
-
-w, b = train_logistic_regression(X, y)
-
-print(_sigmoid(X @ w + b))
+    
