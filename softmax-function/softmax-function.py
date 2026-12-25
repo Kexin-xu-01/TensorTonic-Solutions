@@ -16,9 +16,9 @@ def softmax(x: list) -> np.ndarray:
     
     exp = np.exp(np.subtract(x, m))
 
-    exp_sum = np.sum(exp,axis = 1)
-
-    exp_sum = np.expand_dims(exp_sum, axis = 1)
+    # exp_sum = np.sum(exp,axis = 1)
+    # exp_sum = np.expand_dims(exp_sum, axis = 1)
+    exp_sum = np.sum(exp,axis = 1, keepdims=True)
     output = exp/exp_sum
 
     if x_orig.ndim == 1:
