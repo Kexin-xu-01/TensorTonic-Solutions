@@ -5,7 +5,7 @@ def k_means_assignment(points: list, centroids: list) -> list:
     """
     # Write code here
     assignment = []
-    for p_index, p in enumerate(points):
+    for p in points:
         p = np.array(p)
         p_distance = []
         for c in centroids:
