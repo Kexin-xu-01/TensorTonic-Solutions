@@ -6,6 +6,5 @@ def random_forest_vote(predictions: list) -> list:
     """
     # Write code here
     predictions = np.array(predictions)
-    print(predictions)
 
     return st.mode(predictions, axis = 0).mode
