@@ -15,11 +15,7 @@ def classification_metrics(y_true: list[int], y_pred: list[int], average: str = 
 
     for c_pos, c in enumerate(set(y_true)):
         print("class", c)
-        TP_c = 0
-        FN_c = 0
-        FP_c = 0
-        TN_c = 0
-        count_c = 0
+        TP_c = FN_c = FP_c = count_c = 0
 
         if c == pos_label:
             selected = c_pos
