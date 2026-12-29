@@ -24,10 +24,6 @@ def silhouette_score(X: list, labels: list[int]) -> float:
 
     print(a)
 
-    #print(a.shape)
-
-    #print(mask)
-
     distance_to_class = np.zeros((X.shape[0], len(set(labels))))
     count = 0 
 
@@ -40,11 +36,8 @@ def silhouette_score(X: list, labels: list[int]) -> float:
         class_mask[ :,index] = True
         class_mask[index ,:] = False
         class_mask_false_na = np.where(class_mask == False, np.nan, class_mask)
-        #print(class_mask)
 
         c = np.nanmean(distance * class_mask_false_na, axis = -1)
-        #print(c)
-
         mean_c = np.nanmean(c)
 
         distance_to_class[: ,count] = c 
@@ -53,11 +46,7 @@ def silhouette_score(X: list, labels: list[int]) -> float:
     
     distance_to_class = np.where(distance_to_class == 0, np.nan, distance_to_class)
 
-    #print(distance_to_class)
-
     b = np.nanmin(distance_to_class, axis = 1)
-    print(a)
-    print(b)
 
     s = (b - a) / np.maximum(a, b)
     
