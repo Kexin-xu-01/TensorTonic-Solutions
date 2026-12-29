@@ -34,9 +34,6 @@ def classification_metrics(y_true: list[int], y_pred: list[int], average: str = 
             elif y_true[i] !=c and y_pred[i] == c:
                 FP_c += 1
 
-            elif y_true[i] !=c and y_pred[i] != c:
-                TN_c += 1
-
             if y_true[i] == c:
                 count_c += 1
 
@@ -44,13 +41,11 @@ def classification_metrics(y_true: list[int], y_pred: list[int], average: str = 
         TP.append(TP_c)
         FN.append(FN_c)
         FP.append(FP_c)
-        TN.append(TN_c)
         count.append(count_c)
         
     TP = np.array(TP)
     FN = np.array(FN)
     FP = np.array(FP)
-    TN = np.array(TN)
     count = np.array(count)
     
     P = TP / (TP + FP)
@@ -72,33 +67,12 @@ def classification_metrics(y_true: list[int], y_pred: list[int], average: str = 
     if average == "weighted":
             
         c, count = np.unique(np.array(y_true), return_counts = True)
-        print(c, count)
     
         count = np.array(count)
-        # TP = TP * count
-        # FP = FP * count
-        # TN = TN * count
-        # FN = FN * count
 
         P = TP / (TP + FP)
         R = TP / (TP + FN)
         f1 = 2 * P * R / (P + R)
-        # TP_total = TP @ count.T
-        # FP_total = FP @ count.T
-        # TN_total = TN @ count.T
-        # FN_total = FN @ count.T
-    
-        # print(TP_total, FP_total, FN_total)
-        # if (TP_total + FP_total) == 0:
-        #     P = 0
-        # else:
-        #     P = TP_total / (TP_total + FP_total)
-
-        # if (TP_total + FN_total) == 0:
-        #     R = 0
-        # else:
-        #     R = TP_total / (TP_total + FN_total)
-        # f1 = 2 * P * R / (P + R)
 
         precision = np.sum(P * count) / len(y_pred)
         recall = np.sum(R * count) / len(y_pred)
@@ -107,7 +81,6 @@ def classification_metrics(y_true: list[int], y_pred: list[int], average: str = 
     if average == "micro":
         TP = np.sum(TP)
         FP = np.sum(FP)
-        TN = np.sum(TN)
         FN = np.sum(FN)
 
         P = TP / (TP + FP)
