@@ -9,14 +9,8 @@ def conv2d(x: list, W: list, b: list) -> np.ndarray:
     W = np.array(W)
     b = np.array(b)
 
-    N = x.shape[0]
-    C_in = x.shape[1]
-    H = x.shape[2]
-    w = x.shape[3]
-
-    C_out = W.shape[0]
-    KH = W.shape[2]
-    KW = W.shape[3]
+    N, C_in, H, w = x.shape
+    C_out, _, KH, KW = W.shape
 
     y = np.zeros((N, C_out, H-KH+1, w-KW+1))
     print("y_shape", y.shape)
