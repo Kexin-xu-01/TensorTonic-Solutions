@@ -85,6 +85,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | [Implement Tanh Activation](https://www.tensortonic.com/problems/tanh-activation?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement the hyperbolic tangent activation element-wise with outputs bounded between minus one and one. |
 | [Target Encoding](https://www.tensortonic.com/problems/target-encoding?utm_source=github&utm_medium=community&utm_campaign=solutions) | Encode each categorical value with the mean target observed for its category while preserving row order. |
 | [Warmup + Linear Decay LR Schedule](https://www.tensortonic.com/problems/warmup-decay-lr?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute a learning-rate schedule with linear warmup followed by linear decay across training steps. |
+| [Xavier Initialization](https://www.tensortonic.com/problems/xavier-initialization?utm_source=github&utm_medium=community&utm_campaign=solutions) | Scale raw weights into the Xavier uniform range using a bound derived from fan-in and fan-out. |
 | [Implement z-Score Standardization](https://www.tensortonic.com/problems/zscore-standardization?utm_source=github&utm_medium=community&utm_campaign=solutions) | Standardize NumPy features to zero mean and unit variance with explicit handling for constant columns. |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/kexinxu2001?utm_source=github&utm_medium=community&utm_campaign=solutions)
