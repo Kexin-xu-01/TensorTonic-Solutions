@@ -94,6 +94,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | [Xavier Initialization](https://www.tensortonic.com/problems/xavier-initialization?utm_source=github&utm_medium=community&utm_campaign=solutions) | Scale raw weights into the Xavier uniform range using a bound derived from fan-in and fan-out. |
 | [Implement z-Score Standardization](https://www.tensortonic.com/problems/zscore-standardization?utm_source=github&utm_medium=community&utm_campaign=solutions) | Standardize NumPy features to zero mean and unit variance with explicit handling for constant columns. |
 | [RNN Cell](https://www.tensortonic.com/research/rnn/rnn-cell?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement an Elman RNN cell that combines the current input and previous hidden state before applying tanh. |
+| [Vanishing Gradients](https://www.tensortonic.com/research/rnn/rnn-vanishing-gradients?utm_source=github&utm_medium=community&utm_campaign=solutions) | Simulate vanishing or exploding RNN gradients by repeatedly applying the hidden matrix's spectral norm. |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/kexinxu2001?utm_source=github&utm_medium=community&utm_campaign=solutions)
 <!-- tensortonic:end -->
