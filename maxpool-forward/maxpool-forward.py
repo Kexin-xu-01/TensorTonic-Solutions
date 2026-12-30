@@ -10,7 +10,6 @@ def maxpool_forward(X: list, pool_size: int, stride: int) -> list:
 
     H_out = (H - pool_size) // stride + 1
     W_out = (W - pool_size) // stride + 1
-    print("(H_out,W_out", H_out, W_out)
 
     output = np.zeros((H_out, W_out))
 
