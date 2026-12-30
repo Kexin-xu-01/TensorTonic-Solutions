@@ -21,10 +21,6 @@ def maxpool_forward(X: list, pool_size: int, stride: int) -> list:
             y1 = j*stride
             y2 = j*stride+pool_size
             patch = X[x1:x2, y1:y2]
-            print(x1, x2, y1, y2)
-            
-            print(patch)
-            print("max", np.max(patch))
             output[i,j] = np.max(patch)
 
     return output
