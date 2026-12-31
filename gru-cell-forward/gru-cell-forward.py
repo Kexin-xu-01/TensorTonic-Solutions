@@ -1,5 +1,4 @@
 import numpy as np
-import torch
 
 def gru_cell_forward(x: list, h_prev: list, params: dict) -> np.ndarray:
     """
