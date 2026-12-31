@@ -21,9 +21,7 @@ def bigram_probabilities(tokens: list) -> dict:
                 index_adjacent_word = idx_map.get(adjacent_word)
                 counts[i,index_adjacent_word] +=1
 
-    print(counts)
     counts_sum = counts.sum(axis=1, keepdims=True)
-
     prob = (counts + 1) / (counts_sum + len(vocab))
 
     return {"vocab": vocab, "counts": counts, "probabilities": prob}
