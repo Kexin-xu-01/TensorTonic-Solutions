@@ -29,9 +29,9 @@ def lstm_forward(X: torch.Tensor, W_f: torch.Tensor, W_i: torch.Tensor,
     h_t = h_x
     for t in range(T):
         h_t, C_t = LSTMCell(X[: , t ,:], h_t, C_t)
-        y = h_t @ W_y.T + b_y
-        output.append(y)
+        output.append(h_t)
 
     outputs = torch.stack(output, dim=1)
+    y = outputs @ W_y.T + b_y
 
-    return {"outputs": outputs, "final_hidden_state": h_t, "final_cell_state": C_t}
+    return {"outputs": y, "final_hidden_state": h_t, "final_cell_state": C_t}
