@@ -14,15 +14,11 @@ def pad_sequences(seqs: list, pad_value: int = 0, max_len: int | None = None) ->
         else:
             length =  max([len(x) for x in seqs])
     
-        print(length)
-    
         for n in range(len(seqs)):
             while len(seqs[n]) < length:
                 seqs[n] = seqs[n] + [pad_value]
             seqs[n] = seqs[n][:length]
 
-        
-    
         return seqs
             
     
