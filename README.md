@@ -100,6 +100,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | [Input Gate](https://www.tensortonic.com/research/lstm/lstm-input-gate?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement the LSTM input gate and candidate activation that control new information written to the cell state. |
 | [Output Gate](https://www.tensortonic.com/research/lstm/lstm-output-gate?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement the LSTM output gate and expose the current hidden state from the updated cell memory. |
 | [RNN Cell](https://www.tensortonic.com/research/rnn/rnn-cell?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement an Elman RNN cell that combines the current input and previous hidden state before applying tanh. |
+| [Forward Through Sequence](https://www.tensortonic.com/research/rnn/rnn-forward-sequence?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement a vanilla RNN forward pass that updates and returns hidden states across every sequence time step. |
 | [Vanishing Gradients](https://www.tensortonic.com/research/rnn/rnn-vanishing-gradients?utm_source=github&utm_medium=community&utm_campaign=solutions) | Simulate vanishing or exploding RNN gradients by repeatedly applying the hidden matrix's spectral norm. |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/kexinxu2001?utm_source=github&utm_medium=community&utm_campaign=solutions)
