@@ -14,10 +14,8 @@ def rnn_step_backward(dh: list, cache: list) -> dict:
     b = np.array(b)
 
     dz = dh * (1 - np.square(h_t))
-    print("dz", dz.shape)
 
     dx_t = W.T @ dz
-    print("dx_t", dx_t.shape)
 
     dh_prev = U.T @ dz
 
