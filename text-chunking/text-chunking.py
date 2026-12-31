@@ -5,7 +5,6 @@ def text_chunking(tokens: list, chunk_size: int, overlap: int) -> list:
     """
     # Write code here
     step_size = chunk_size - overlap
-    print("how many steps", len(tokens)/step_size)
     step_num = math.ceil(len(tokens)/step_size)
 
     chunk = []
