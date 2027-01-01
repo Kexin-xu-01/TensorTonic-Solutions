@@ -15,9 +15,10 @@ def bleu_score(candidate: list, reference: list, max_n: int) -> float:
         c_count = Counter(find_ngrams(candidate, n))
         r_count = Counter(find_ngrams(reference, n))
         c_count_total = sum(c_count.values())
-        for key in c_count:
-            if r_count[key] < c_count[key]:
-                c_count[key] = r_count[key]
+        # for key in c_count:
+        #     if r_count[key] < c_count[key]:
+        #         c_count[key] = r_count[key]
+        c_count = c_count & r_count
 
         p_n = sum(c_count.values())/ c_count_total
         p.append(p_n)
