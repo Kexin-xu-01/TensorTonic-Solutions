@@ -117,6 +117,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | [Vanishing Gradients](https://www.tensortonic.com/research/rnn/rnn-vanishing-gradients?utm_source=github&utm_medium=community&utm_campaign=solutions) | Simulate vanishing or exploding RNN gradients by repeatedly applying the hidden matrix's spectral norm. |
 | [Embedding Layer](https://www.tensortonic.com/research/transformer/transformers-embedding?utm_source=github&utm_medium=community&utm_campaign=solutions) | Create PyTorch token embeddings and scale each lookup by the square root of the Transformer model dimension. |
 | [Feed-Forward Network](https://www.tensortonic.com/research/transformer/transformers-feed-forward?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement the Transformer's position-wise feed-forward network with two linear projections and a ReLU activation. |
+| [Layer Normalization](https://www.tensortonic.com/research/transformer/transformers-layer-normalization?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement Transformer layer normalization in PyTorch using per-token mean, variance, scale, and bias. |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/kexinxu2001?utm_source=github&utm_medium=community&utm_campaign=solutions)
 <!-- tensortonic:end -->
