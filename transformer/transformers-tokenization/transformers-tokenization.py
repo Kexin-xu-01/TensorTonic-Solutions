@@ -36,8 +36,10 @@ class SimpleTokenizer:
         """
         output = [self.id_to_word[i] if i in self.id_to_word.keys() else self.unk_token for i in ids]
 
-        sentence = ""
-        for i in output:
-            sentence += " " + i
+        return " ".join(self.id_to_word[i] if i in self.id_to_word.keys() else self.unk_token for i in ids)
 
-        return sentence.strip()
+        # sentence = ""
+        # for i in output:
+        #     sentence += " " + i
+
+        # return sentence.strip()
